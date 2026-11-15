@@ -22,3 +22,12 @@ This repository provides a fully reproducible experimental pipeline for cross-co
 ├── CITATION.cff                        # Citation metadata for academic referencing
 ├── LICENSE                             # MIT License
 └── requirements.txt                    # Python package dependencies
+```
+## Datasets & Download Links
+
+Due to dataset licensing restrictions, raw audio files are not distributed in this repository. All four benchmark datasets were obtained via Kaggle (as implemented in `notebooks/00_data_preparation/Datasetleri indirme kodu.ipynb`). Please download them from the links below and place them under your configured `DATA_ROOT` directory:
+
+1. **CREMA-D**: [https://www.kaggle.com/datasets/...](https://www.kaggle.com/datasets/...)
+2. **RAVDESS**: [https://www.kaggle.com/datasets/...](https://www.kaggle.com/datasets/...)
+3. **TESS**: [https://www.kaggle.com/datasets/...](https://www.kaggle.com/datasets/...)
+4. **SAVEE**: [https://www.kaggle.com/datasets/...](https://www.kaggle.com/datasets/...)
