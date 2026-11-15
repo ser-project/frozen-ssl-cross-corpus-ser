@@ -1,2 +1,24 @@
-# frozen-ssl-cross-corpus-ser
-Official implementation of "Efficient Layer Selection and Downstream Architecture Design for Frozen SSL-Based Cross-Corpus Speech Emotion Recognition"
+# Efficient Layer Selection and Downstream Architecture Design for Frozen SSL-Based Cross-Corpus Speech Emotion Recognition
+
+Official code repository for the manuscript "Efficient Layer Selection and Downstream Architecture Design for Frozen SSL-Based Cross-Corpus Speech Emotion Recognition" 
+## Overview
+
+This repository provides a fully reproducible experimental pipeline for cross-corpus Speech Emotion Recognition (SER) using frozen Self-Supervised Learning (SSL) speech representations (WavLM, HuBERT, and wav2vec 2.0). The codebase covers standardized preprocessing across four benchmark datasets, speaker-disjoint cross-corpus evaluation splits (`CC2`, `CC3`, `CC4`), systematic evaluation of downstream classifier architectures, layer-wise representation analysis, statistical significance testing, and computational efficiency benchmarking.
+
+## Repository Structure
+
+```text
+├── data/
+│   ├── cc_splits.json                  # Speaker-disjoint train/val/test split definitions (CC2, CC3, CC4)
+│   └── master_manifest.csv             # Unified metadata mapping (file ID, corpus, speaker ID, emotion label)
+├── notebooks/
+│   ├── 00_data_preparation/            # Dataset download, 16 kHz resampling, duration analysis, preprocessing & split verification
+│   ├── 01_feature_extraction/          # Frozen SSL feature extraction (WavLM, HuBERT, wav2vec 2.0)
+│   ├── 02_stage1_encoders/             # Stage 1: Comparison of frozen SSL backbones (H0 baseline)
+│   ├── 03_stage2_architectures/        # Stage 2: Downstream architecture evaluation (H1 & H2v2)
+│   ├── 04_stage3_layers/               # Stage 3: Layer-wise performance & statistical curve analysis
+│   ├── 05_layer6_vs_weightedsum/       # Direct comparison between Layer 6 and learnable Weighted-Sum
+│   └── 06_analysis/                    # Probes, t-SNE/UMAP, TOST/bootstrap tests, efficiency & baseline benchmarks
+├── CITATION.cff                        # Citation metadata for academic referencing
+├── LICENSE                             # MIT License
+└── requirements.txt                    # Python package dependencies
