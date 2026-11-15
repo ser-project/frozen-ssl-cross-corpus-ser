@@ -25,9 +25,9 @@ This repository provides a fully reproducible experimental pipeline for cross-co
 ```
 ## Datasets & Download Links
 
-Due to dataset licensing restrictions, raw audio files are not distributed in this repository. All four benchmark datasets were obtained via Kaggle (as implemented in `notebooks/00_data_preparation/Datasetleri indirme kodu.ipynb`). Please download them from the links below and place them under your configured `DATA_ROOT` directory:
+Due to dataset licensing restrictions, raw audio files are not distributed in this repository. All four benchmark datasets were retrieved from Kaggle via `kagglehub` (as implemented in `notebooks/00_data_preparation/01_download_datasets.ipynb`). Please download them from the links below and place them under your configured `DATA_ROOT` directory:
 
-1. **CREMA-D**: [https://www.kaggle.com/datasets/...](https://www.kaggle.com/datasets/...)
-2. **RAVDESS**: [https://www.kaggle.com/datasets/...](https://www.kaggle.com/datasets/...)
-3. **TESS**: [https://www.kaggle.com/datasets/...](https://www.kaggle.com/datasets/...)
-4. **SAVEE**: [https://www.kaggle.com/datasets/...](https://www.kaggle.com/datasets/...)
+1. **CREMA-D**: [https://www.kaggle.com/datasets/ejlok1/cremad](https://www.kaggle.com/datasets/ejlok1/cremad)
+2. **RAVDESS**: [https://www.kaggle.com/datasets/uwrfkaggler/ravdess-emotional-speech-audio](https://www.kaggle.com/datasets/uwrfkaggler/ravdess-emotional-speech-audio)
+3. **TESS**: [https://www.kaggle.com/datasets/ejlok1/toronto-emotional-speech-set-tess](https://www.kaggle.com/datasets/ejlok1/toronto-emotional-speech-set-tess)
+4. **SAVEE**: [https://www.kaggle.com/datasets/ejlok1/surrey-audiovisual-expressed-emotion-savee](https://www.kaggle.com/datasets/ejlok1/surrey-audiovisual-expressed-emotion-savee)
