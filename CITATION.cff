@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or repository, please cite it as below."
+title: "Efficient Layer Selection and Downstream Architecture Design for Frozen SSL-Based Cross-Corpus Speech Emotion Recognition"
+authors:
+  - family-names: "Alasaaf"
+    given-names: "Rımaz"
+  - family-names: "Esra"
+    given-names: "Aykut"
+  - family-names: "Gökmen"
+    given-names: "Canan Zehranur"
+  - family-names: "Arar"
+    given-names: "Mahmut Esat"
+url: "https://github.com/ser-project/frozen-ssl-cross-corpus-ser"
+repository-code: "https://github.com/ser-project/frozen-ssl-cross-corpus-ser"
+license: MIT
+date-released: "2026-11-29"
